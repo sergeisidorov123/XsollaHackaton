@@ -1,0 +1,9 @@
+{
+  "measure": "revenue_usd",
+  "group_by": "day",
+  "total": 1000.0,
+  "rows": [
+    {"key": "2026-01-01", "value": 500.0},
+    {"key": "2026-01-02", "value": 500.0}
+  ]
+}

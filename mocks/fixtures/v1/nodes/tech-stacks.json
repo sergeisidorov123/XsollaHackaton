@@ -1,0 +1,14 @@
+{
+  "count": 1,
+  "limit": 50,
+  "offset": 0,
+  "items": [
+    {
+      "id": "tech-1",
+      "name": "GraphQL",
+      "category": "API",
+      "description": "A schema-based API layer used by the product team.",
+      "active": true
+    }
+  ]
+}

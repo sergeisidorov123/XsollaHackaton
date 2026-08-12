@@ -1,0 +1,8 @@
+{
+  "count": 1,
+  "limit": 50,
+  "offset": 0,
+  "items": [
+    {"id": "emp-1", "name": "Alice"}
+  ]
+}

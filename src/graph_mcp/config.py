@@ -48,3 +48,8 @@ class Settings(BaseSettings):
 def get_settings() -> Settings:
     """Return a cached Settings instance."""
     return Settings()
+
+
+def reset_settings() -> None:
+    """Clear cached settings, useful for tests that modify env vars at runtime."""
+    get_settings.cache_clear()

@@ -1,0 +1,10 @@
+{
+  "nodes": [
+    {"path": "employees", "count": 10},
+    {"path": "departments", "count": 3}
+  ],
+  "relationships": [
+    {"path": "reports-to", "count": 9},
+    {"path": "works-in", "count": 10}
+  ]
+}

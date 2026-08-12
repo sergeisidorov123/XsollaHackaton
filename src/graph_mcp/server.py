@@ -14,4 +14,6 @@ mcp: FastMCP = FastMCP(
     ),
 )
 
-# Phase 2+: from .tools import register_all; register_all(mcp)
+from .tools import register_all
+
+register_all(mcp)

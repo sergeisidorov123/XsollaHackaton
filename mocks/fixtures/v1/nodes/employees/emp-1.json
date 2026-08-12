@@ -1,0 +1,7 @@
+{
+  "id": "emp-1",
+  "name": "Alice",
+  "title": "Product Manager",
+  "department": "dept-1",
+  "email": "alice@example.com"
+}

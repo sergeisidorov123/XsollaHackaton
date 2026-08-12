@@ -1,0 +1,8 @@
+{
+  "count": 1,
+  "limit": 50,
+  "offset": 0,
+  "items": [
+    {"from": "emp-1", "to": "emp-2"}
+  ]
+}

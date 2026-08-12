@@ -1,0 +1,17 @@
+{
+  "nodes": [
+    {"name": "Employee", "path": "employees"},
+    {"name": "Department", "path": "departments"},
+    {"name": "Project", "path": "projects"},
+    {"name": "Skill", "path": "skills"},
+    {"name": "Product", "path": "products"},
+    {"name": "Publisher", "path": "publishers"}
+  ],
+  "relationships": [
+    {"name": "REPORTS_TO", "path": "reports-to"},
+    {"name": "WORKS_IN", "path": "works-in"},
+    {"name": "HAS_SKILL", "path": "has-skill"},
+    {"name": "PUBLISHES", "path": "publishes"},
+    {"name": "DELIVERS", "path": "delivers"}
+  ]
+}
