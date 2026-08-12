@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Tooling caches
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# Env / secrets
+.env
+.venv
+.env.*
+!.env.example
+
+# Claude Code local settings (personal; the permission allowlist may contain secrets)
+.claude/settings.local.json
+.claude/settings.local.json.*
+
+# OS
+.DS_Store
