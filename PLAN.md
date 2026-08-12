@@ -49,13 +49,13 @@ MVP покрывает **ядро** API, периферия — через **м�
   - Баннер FastMCP на старте ходит на PyPI → падает за socks-прокси; запускаем с `show_banner=False`.
   - httpx с дефолтным `trust_env=True` падает на `all_proxy=socks://…`; прямой доступ работает с `trust_env=False` (`/health` → 204).
 
-### Фаза 1 — HTTP-клиент, кэш и модели
-- [ ] `client.py` — `GraphApiClient` на `httpx.AsyncClient(trust_env=False)`: базовый URL, инъекция `Authorization: Bearer`, таймаут.
-- [ ] Ретраи (экспоненц. бэкофф на 5xx/сетевые, 2–3 попытки) и маппинг ошибок (`401`/`400`+`available`/`filterable_fields`/`404`).
-- [ ] Хелпер пагинации (`limit`/`offset`/`cursor`/`sort`/`q` + сбор `next_cursor`).
-- [ ] `cache.py` — Redis read-through (`redis.asyncio`): ключ `prefix:метод:путь?sorted_query`, TTL (`schema`/`stats` vs остальное), **graceful degradation** при недоступности Redis; `404`/`400` не кэшируем.
-- [ ] `models.py` — pydantic-модели core-узлов, рёбер (с `props`), `ListEnvelope[T]`, `MetricAggregate`, `Error`.
-- [ ] Единый интерфейс `fetch_list`/`fetch_node` (общий для реального клиента и мок-провайдера).
+### Фаза 1 — HTTP-клиент, кэш и модели ✅ ГОТОВО
+- [x] `client.py` — `GraphApiClient` на `httpx.AsyncClient(trust_env=False)`: базовый URL, инъекция `Authorization: Bearer`, таймаут.
+- [x] Ретраи (экспоненц. бэкофф на 5xx/сетевые, 2–3 попытки) и маппинг ошибок (`401`/`400`+`available`/`filterable_fields`/`404`).
+- [x] Хелпер пагинации (`limit`/`offset`/`cursor`/`sort`/`q` + сбор `next_cursor`).
+- [x] `cache.py` — Redis read-through (`redis.asyncio`): ключ `prefix:метод:путь?sorted_query`, TTL (`schema`/`stats` vs остальное), **graceful degradation** при недоступности Redis; `404`/`400` не кэшируем.
+- [x] `models.py` — pydantic-модели core-узлов, рёбер (с `props`), `ListEnvelope[T]`, `MetricAggregate`, `Error`.
+- [x] Единый интерфейс `fetch_list`/`fetch_node` (общий для реального клиента и мок-провайдера).
 - **Готово, когда:** `test_client.py` (respx) проверяет auth-заголовок, ретрай, маппинг ошибок, парсинг envelope; `test_cache.py` — hit/miss и работу при «упавшем» Redis.
 
 ### Фаза 2 — Служебные инструменты
